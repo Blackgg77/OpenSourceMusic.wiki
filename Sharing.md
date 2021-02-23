@@ -1,0 +1,2 @@
+### Media Sharing
+The Idea of this repository is to share music, all the songs you will find here are free to be used as you wish as long as you give credit to where you got it from. We encourage the idea of content creators to have a place to display their music and would love to see it grow with more people adding their own folders with music they either made or found.
