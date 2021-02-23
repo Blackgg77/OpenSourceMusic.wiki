@@ -2,6 +2,6 @@
 
 [Installation](https://github.com/Blackgg77/OpenSourceMusic/wiki/How-to-Install-Songs)
 
-[Sharing](
+[Sharing](https://github.com/Blackgg77/OpenSourceMusic/wiki/)
 
 [License](
